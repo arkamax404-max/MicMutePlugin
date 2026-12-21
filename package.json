@@ -16,7 +16,7 @@
     "package": "node scripts/package.mjs"
   },
   "dependencies": {
-    "ws": "8.21.3"
+    "ws": "8.23.0"
   },
   "devDependencies": {
     "esbuild": "0.25.9",
